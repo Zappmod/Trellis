@@ -21,6 +21,24 @@
       "icon": "🗺️"
     },
     {
+      "id": "cobol-to-java",
+      "title": "Lab 4: Z COBOL to Java",
+      "description": "Analyze a CICS/DB2 policy update program and convert it into a Java 21 Spring Boot REST service with Spring Data JPA.",
+      "file": "cobol-to-java.md",
+      "duration": "30–45 min",
+      "difficulty": "Intermediate",
+      "icon": "☕"
+    },
+    {
+      "id": "ui-modernization",
+      "title": "Lab 5: Z UI Modernization",
+      "description": "Transform CICS green screen applications into modern web interfaces by analyzing BMS maps and generating UI components with REST APIs.",
+      "file": "ui-modernization.md",
+      "duration": "45 min",
+      "difficulty": "Intermediate",
+      "icon": "🖥️"
+    },
+    {
       "id": "assembler-explanation",
       "title": "Lab 8: Assembler Explanation & Understanding",
       "description": "Understand a real IBM HLASM application from business analyst, developer, and technical analyst perspectives with Mermaid diagrams.",
