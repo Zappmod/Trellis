@@ -1,0 +1,34 @@
+{
+  "title": "Bob Premium for Z",
+  "subtitle": "Bobathon Guide",
+  "labs": [
+    {
+      "id": "lab-setup",
+      "title": "Lab 1: Getting Started",
+      "description": "Set up Bob, scan your workspace, initialize Agent.md, and generate a Data Dictionary.",
+      "file": "lab-setup.md",
+      "duration": "20 min",
+      "difficulty": "Beginner",
+      "icon": "🚀"
+    },
+    {
+      "id": "understand",
+      "title": "Lab 3: Application Discovery & Understanding",
+      "description": "Explore call graphs, DB2 access graphs, flow charts, complexity reports, and variable data flow across the GENAPP application.",
+      "file": "understand.md",
+      "duration": "30 min",
+      "difficulty": "Beginner",
+      "icon": "🗺️"
+    },
+    {
+      "id": "assembler-explanation",
+      "title": "Lab 8: Assembler Explanation & Understanding",
+      "description": "Understand a real IBM HLASM application from business analyst, developer, and technical analyst perspectives with Mermaid diagrams.",
+      "file": "assembler-explanation.md",
+      "duration": "30–45 min",
+      "difficulty": "Beginner–Intermediate",
+      "icon": "🧩",
+      "category": "assembler"
+    }
+  ]
+}
