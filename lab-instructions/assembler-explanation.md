@@ -136,11 +136,12 @@ With Bob fully set up, your first question is the one a business analyst or proj
 
 ![Bob's plain-English business summary of the whole AsmSampleCode application](images/asm-7.png)
 
-   > **What you get from Bob:** A plain-English description of the whole application's purpose — told as a business story, not a technical inventory. Bob reads all six files together and synthesises a single coherent output. This is the same answer you would want before walking into a meeting with a project manager or business owner.
+   > **What you get from Bob:** Bob will create a Docs folder within your workspace and write an `ACLS-Business-Analyst-Guide.md` file The guide provides a plain-English description of the whole application's purpose — told as a business story, not a technical inventory. Bob reads all six files together and synthesises a single coherent output. This is the same answer you would want before walking into a meeting with a project manager or business owner.
 
    > **Tip:** Take the time to review key areas of the output like Dependency Maps, Data Flow, Who calls the application, etc.
 
-![Bob's continued business summary showing application purpose and stakeholder context](images/asm-8.png)
+![Bob's continued business summary showing application purpose and stakeholder context](<img width="1302" height="848" alt="Screenshot 2026-12-16 at 12 35 23 PM" src="https://github.com/user-attachments/assets/030a392c-86cd-49ca-b595-a0cf7c612596" />
+)
 
 2. **Ask Bob to generate an executive summary document**
    - Enter the following prompt:
