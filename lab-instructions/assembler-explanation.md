@@ -1,7 +1,7 @@
 # Use Case: Assembler Explanation & Understanding
 
 > **Prerequisites:** None — setup is included in this use case
-> **Code Set:** `AsmSampleCode` — 3 Assembler programs, 2 macros, 1 COBOL program
+> **Code Set:** `ISDSQL00.txt` — 1 Assembler program
 > **Duration:** 30–45 minutes
 > **Difficulty:** Beginner–Intermediate
 
@@ -21,12 +21,7 @@ The code set contains:
 
 | File | Type | What it does |
 |---|---|---|
-| `ASMSQL.asm` | Assembler program | Embedded DB2 SQL, cursor lifecycle, decision logic |
-| `ASMCICS.asm` | Assembler program | CICS transaction start, ECB wait, EIB/CWA access |
-| `ASMCALEX.asm` | Assembler program | Language Environment entry, calls COBCALEX |
-| `CALLEX.MAC` | Macro | Dynamic/static module load and call helper |
-| `MDSECT.MAC` | Macro | Data section generator |
-| `COBCALEX.cbl` | COBOL program | Called by ASMCALEX — the mixed-language callee |
+| `ISDSQL00.txt` | Assembler program | Embedded DB2 SQL, cursor lifecycle, decision logic |
 
 ---
 
@@ -49,7 +44,7 @@ Before asking Bob any questions, you need to give it full knowledge of the AsmSa
 ### Actions
 
 1. **Open the workspace folder**
-   - In VS Code, select **File → Open Folder** and open the `AsmSampleCode` folder
+   - In VS Code, select **File → Open Folder** and open the `Trellis - Bobathon Assets` folder
    - You should see all three Assembler programs, the macros, the COBOL program, and the include file in the Explorer panel
 
    > **Important:** Open the **whole folder** — not an individual file. Bob needs to see the entire workspace to answer application-level questions.
