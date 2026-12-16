@@ -1,7 +1,7 @@
 # Use Case: Z UI Modernization — CICS to Modern Web
 
 > **Prerequisites:** Complete `building-labs/00-lab-setup.md` before starting this use case.
-> **Code Set:** Any COBOL workspace — recommended code: `Sample Code`
+> **Code Set:** COBOL Online Transaction Processing — recommended program: `ALPMMDSA.cbl`
 > **Duration:** 45 minutes
 > **Difficulty:** Intermediate
 
@@ -9,30 +9,30 @@
 
 ## Overview
 
-In this use case, you'll transform CICS green screen applications into modern web interfaces — analyzing BMS maps, understanding screen flow, and generating modern UI components with REST APIs.
+In this use case, you'll transform mainframe interactive transaction screens into modern web interfaces — analyzing screen flow, field validation, dynamic screen attributes, and generating modern UI components with REST APIs using `ALPMMDSA.cbl` (Single Item General Transaction).
 
 ---
 
-## Exercise: Understand & Analyze Insurance Application
+## Exercise: Understand & Analyze Transaction Application
 
-Learn to analyze CICS screens and understand the business flow, data requirements, and user interactions.
+Learn to analyze transaction screen logic (`ALPMMDSA.cbl`) and understand the business flow, data requirements, dynamic screen attributes, and user interactions.
 
 ### Actions
 
 1. Ensure you are in **Z Architect** mode, and copy and paste the following into the chat:
 
 ```
-   Create an analysis document of this application that helps analyze the conversion of greenscreens to a modern UI
-   1. Identify all screens and their purposes
-   2. Map screen fields to data entities
-   3. Identify user workflows and navigation patterns
-   4. Determine which screens should become:
+   Create an analysis document of ALPMMDSA.cbl that helps analyze the conversion of greenscreens to a modern UI
+   1. Identify all screens/input forms and their purposes (e.g. Single Item Monetary Transactions, ACH, Refunds, Write-Offs, Loan Closings)
+   2. Map screen fields and working storage/pass areas (ALWMDS, ALT0242, IXCOM1) to data entities
+   3. Identify user workflows and navigation patterns (validation, online posting, error handling)
+   4. Determine which transaction views should become:
       - Separate pages
       - Modal dialogs
       - Inline forms
       - Dashboard widgets
-   5. Identify data relationships between screens
-   6. Suggest modern UI/UX improvements
+   5. Identify data relationships between transaction input and account master records
+   6. Suggest modern UI/UX improvements (dynamic validation, responsive forms, status feedback)
    Provide a comprehensive analysis with:
    - Screen inventory and categorization
    - Data model mapping
