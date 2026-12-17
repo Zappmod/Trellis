@@ -140,8 +140,7 @@ With Bob fully set up, your first question is the one a business analyst or proj
 
    > **Tip:** Take the time to review key areas of the output like Dependency Maps, Data Flow, Who calls the application, etc.
 
-![Bob's continued business summary showing application purpose and stakeholder context](<img width="1302" height="848" alt="Screenshot 2026-12-16 at 12 35 23 PM" src="https://github.com/user-attachments/assets/030a392c-86cd-49ca-b595-a0cf7c612596" />
-)
+![Bob's continued business summary showing application purpose and stakeholder context](images/Understand-business-analyst.png)
 
 2. **Ask Bob to generate an executive summary document**
    - Enter the following prompt:
