@@ -149,11 +149,10 @@ With Bob fully set up, your first question is the one a business analyst or proj
    Based on your analysis of the Trellis - Bobathon Assets workspace, generate a short executive summary document for this application. Write it for a non-technical audience.
    Include: the application's purpose, the business value it delivers, the key components it contains (described in plain English, not file names), and any risks or dependencies a business stakeholder should be aware of.
    ```
-![Bob's generated executive summary document for the AsmSampleCode application — page 1](/images/assembeler-exexutive-summary.png)
 
    > **What you get from Bob:** A ready-to-use document you could share with a business owner, project sponsor, or new team member who has no mainframe background. Bob generates this directly from the Assembler source — no human summarisation required.
 
-![Bob's generated executive summary document for the AsmSampleCode application — page 2](images/asm-10.png)
+![Bob's generated executive summary document for the AsmSampleCode application — page 1](/images/assembeler-exexutive-summary.png)
 
 ### Expected Results
 
