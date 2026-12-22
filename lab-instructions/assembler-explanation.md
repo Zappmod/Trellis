@@ -178,7 +178,7 @@ Now that you have the business picture, ask Bob to show you the technical struct
    - Enter the following prompt:
 
    ```
-   Looking at the whole AsmSampleCode application, show me how it is structured technically.
+   Looking at the whole application, show me how it is structured technically.
    - What is each program's role and how do the programs relate to each other?
    - Which programs call which — what is the full call chain from the entry point to the exit?
    - Where does the COBOL program fit in and how does it connect to the Assembler code?
@@ -191,7 +191,7 @@ Now that you have the business picture, ask Bob to show you the technical struct
 
    > **What you get from Bob:** A full application architecture diagram — every program, macro, and COBOL callee mapped with their connections and a plain-English label on each node. This is the kind of diagram a senior developer would spend hours producing manually from reading individual files. Bob produces it in seconds from the whole workspace.
 
-![Bob's application architecture diagram showing all programs, macros, and connections with plain-English labels](images/asm-12.png)
+![Bob's application architecture diagram showing all programs, macros, and connections with plain-English labels](/images/as-application-structure.png)
 
 2. **Ask about the cross-language boundary**
    - Enter the following prompt:
@@ -209,7 +209,7 @@ Now that you have the business picture, ask Bob to show you the technical struct
 
    > **What you get from Bob:** A sequence diagram showing the exact moment where two different languages hand control to each other — with the data that moves at that boundary made explicit. This cross-language interface is invisible when reading files one at a time and only becomes clear when Bob looks at the whole application together.
 
-![Bob's Assembler-to-COBOL sequence diagram showing the call boundary and data passed at the interface — part 2](images/asm-14.png)
+![Bob's Assembler-to-COBOL sequence diagram showing the call boundary and data passed at the interface — part 2](/images/Se-Diagram.png)
 
 ### Expected Results
 
