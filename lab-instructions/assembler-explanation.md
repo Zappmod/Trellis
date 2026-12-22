@@ -39,7 +39,7 @@ By the end of this use case, you will be able to:
 
 ## Part 1: Set Up Bob for This Workspace
 
-Before asking Bob any questions, you need to give it full knowledge of the AsmSampleCode workspace. This takes two steps: scanning the workspace to build a metadata database, and running `/init` to create the AGENTS.md context file. Both steps take only a few minutes and Bob guides you through them.
+Before asking Bob any questions, you need to give it full knowledge of the Trellis Bobathon Assets workspace. This takes two steps: scanning the workspace to build a metadata database, and running `/init` to create the AGENTS.md context file. Both steps take only a few minutes and Bob guides you through them.
 
 ### Actions
 
@@ -124,7 +124,7 @@ With Bob fully set up, your first question is the one a business analyst or proj
    - Enter the following prompt into the chat window:
 
    ```
-   Write a comprehensive document for a business analyst, look at the entire Asm Sample Code workspace,  all the Assembler programs, macros, and the COBOL program together, as if this is a complete application.
+   Write a comprehensive document for a business analyst, look at the entire Trellis Bobathon Assets workspace,  all the Assembler programs, macros, and the COBOL program together, as if this is a complete application.
    Explain it in plain English, as if speaking to a business analyst who has never seen code before, use mermaid graphs when applicable:
    - What does this application do as a whole?
    - What business or technical problem does it exist to solve?
@@ -146,7 +146,7 @@ With Bob fully set up, your first question is the one a business analyst or proj
    - Enter the following prompt:
 
    ```
-   Based on your analysis of the Trellis - Bobathon Assets workspace, generate a short executive summary document for this application. Write it for a non-technical audience.
+   Based on your analysis of the Trellis Bobathon Assets workspace, generate a short executive summary document for this application. Write it for a non-technical audience.
    Include: the application's purpose, the business value it delivers, the key components it contains (described in plain English, not file names), and any risks or dependencies a business stakeholder should be aware of.
    ```
 
